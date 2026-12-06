@@ -8,4 +8,4 @@ jobs:
   ping:
     runs-on: ubuntu-latest
     steps:
-      - run: curl -fsS https://YOUR-APP.onrender.com/
+      - run: curl -fsS https://decipher-kleq.onrender.com/
